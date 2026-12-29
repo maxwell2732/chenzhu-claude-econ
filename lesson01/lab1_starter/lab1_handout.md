@@ -8,7 +8,7 @@
 
 目标：`claude` 能在新终端里启动，Python 或 Stata 能在命令行直接调用。
 
-1. 按官方文档安装 Claude Code，并用你的订阅或 API Key 登录。
+1. 按 [Claude Code 官方安装说明](https://code.claude.com/docs/en/quickstart)安装，并用你的订阅或 API Key 登录。
 2. **关掉终端，重新打开一个**，运行 `claude`，确认能启动。
 3. 检查你的分析软件能否在命令行调用：
    - Python：`python --version` 或 `python3 --version`
@@ -21,6 +21,8 @@
 
 ## B. 写你自己的 CLAUDE.md（约 15 分钟）
 
+`/init` 会读取文件夹里已有的文件来起草。解压后的 `lab1` 已包含说明和 `download_wdi.py`，可以直接运行 `/init`。如果你另建了空文件夹，先把脚本或项目说明放进去。
+
 1. 在 `~/lab1/` 里运行 `claude`，输入 `/init`，让它生成一份初稿。
 2. 打开 `CLAUDE.md.template`，参考它把初稿**改成你自己的版本**。至少写清楚：
    - 原始数据放在哪里、是否只读；
@@ -30,7 +32,7 @@
 
 > **常见错误**：会话中途改了 CLAUDE.md，就以为马上生效。改完要开新会话再确认。
 
-用 Codex 的同学：把 `codex_adapt_prompt.md` 里的提示交给 Codex，让它生成 AGENTS.md，再用同样的方法确认它读到了。
+用 Codex 或 Antigravity 的同学：把 [材料适配提示](codex_adapt_prompt.md)交给它，让它生成 `AGENTS.md`，再用同样的方法确认它读到了。
 
 ---
 

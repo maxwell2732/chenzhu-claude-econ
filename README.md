@@ -14,7 +14,7 @@
 
 <p align="center"><a href="#open-research">开放研究宣言</a> · <a href="#curriculum">课程路径</a> · <a href="#materials">讲义与作业</a> · <a href="#start">开始学习</a> · <a href="#workflows">我的研究工具</a> · <a href="#connect">与我交流</a></p>
 
-<p align="center">最后更新：2026 年 11 月 3 日</p>
+<p align="center">最后更新：2026 年 12 月 29 日</p>
 
 ---
 
@@ -115,9 +115,9 @@
 - 面向博士生、高年级硕士生和青年教师。本科生建议先用传统方式打好专业基础。
 
 <details>
-<summary><strong>使用 Codex、Trae 或 WorkBuddy 的同学：材料适配与联网设置</strong></summary>
+<summary><strong>使用 Codex、Antigravity 或 WorkBuddy 的同学：材料适配与联网设置</strong></summary>
 
-课程材料按 Claude Code 组织（`CLAUDE.md`、`.claude/skills/`）。用 Codex 的同学可以让它读取这些文件，自动生成对应的 `AGENTS.md`，提示见第 1 课作业包里的 `codex_adapt_prompt.md`。国内的 Trae 和 WorkBuddy 也支持 skill；Trae 桌面版可以在设置中打开对 `CLAUDE.md` 和 `AGENTS.md` 的读取。这些工具更新很快，具体以各自当前的官方文档为准。
+课程材料按 Claude Code 组织（`CLAUDE.md`、`.claude/skills/`）。用 Codex 或 Antigravity 的同学可以让智能体生成对应的 `AGENTS.md`，并把项目级 skill 适配到 `.agents/skills/`。第 1 课的[材料适配提示](lesson01/lab1_starter/codex_adapt_prompt.md)也适用于 WorkBuddy，按它的项目规则和 skill 格式调整即可。
 
 Codex 默认的沙箱不允许终端命令联网，下载数据的脚本会报错（Windows 上是 `WinError 10013`）。在 `~/.codex/config.toml` 里加上下面两行，然后重启 Codex：
 

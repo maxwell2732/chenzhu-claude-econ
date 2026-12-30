@@ -7,7 +7,7 @@
     python clean_comments_example.py data/raw/xhs_20261101.json
 
 输入：一个 JSON 文件，内容是评论记录的列表，每条记录至少包含
-    note_id, comment_id, user_name, comment_text, comment_time_raw, collected_at
+    note_id, comment_id, user_key（或 user_name）, comment_text, comment_time_raw, collected_at
 可选字段：note_title, note_time, likes, is_author_reply, is_pinned
 
 输出：
@@ -116,7 +116,7 @@ def main(path):
         rec = {
             "note_id": r.get("note_id"),
             "comment_id": r.get("comment_id"),
-            "user_hash": pseudonym(r.get("user_name")),
+            "user_hash": pseudonym(r.get("user_key") or r.get("user_name")),
             "comment_date": d.isoformat(),
             "likes": r.get("likes") if r.get("likes") not in ("", None) else "",
             "text": text,

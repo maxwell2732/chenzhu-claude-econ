@@ -14,7 +14,7 @@
 
 <p align="center"><a href="#open-research">开放研究宣言</a> · <a href="#curriculum">课程路径</a> · <a href="#materials">讲义与作业</a> · <a href="#start">开始学习</a> · <a href="#workflows">我的研究工具</a> · <a href="#connect">与我交流</a></p>
 
-<p align="center">最后更新：2026 年 12 月 29 日</p>
+<p align="center">最后更新：2026 年 12 月 30 日</p>
 
 ---
 
@@ -63,7 +63,7 @@
 | 课次 | 研究主题与现场演示 | 你将完成的成果 |
 | :---: | :--- | :--- |
 | **01** | **从大语言模型到智能体**<br>写 CLAUDE.md，用 Plan mode 完成一个小任务 | 安装、写自己的 CLAUDE.md、完成一个核对过的任务 |
-| **02** | **从一个模糊的想法到一张可用在论文中的图表**<br>用公开数据接口下载世界银行数据；小红书评论采集：智能体操作浏览器，人扫码登录 | 从空文件夹到一张能复现的图（世界银行数据或社媒评论） |
+| **02** | **从一个模糊的想法到一张可用在论文中的图表**<br>从 FAOSTAT 下载公开数据并绘制作物单产图；小红书评论采集：智能体操作浏览器，人扫码登录 | 从空文件夹到一张能复现的图（FAO 作物单产或社媒评论） |
 | **03** | **微观调查数据：审查、清理、合并**<br>用 research harness 清理 CHNS，生成 codebook | 审查报告、清理后的面板、带变量定义的 codebook |
 | **04** | **计量识别与论文复现，写出第一个 Skill**<br>CHARLS 长护险 staggered DID；一篇论文的复现；用大模型构造变量时怎样验证 | DID 或复现结果，以及你自己写的 SKILL.md |
 | **05** | **理论建模、写作与可审计性**<br>用 pAI-Econ 构建理论模型；我的论文写作顺序；新会话审稿 | 综合作业（二选一）：别人能重跑的复制包，或一节理论机制 |
@@ -77,7 +77,7 @@
 
 | 课次 | 课程名称 | 课堂讲义 | 图文作业说明 | 作业包 | 在线浏览 |
 | :---: | :--- | :---: | :---: | :---: | :---: |
-| **01** | 从大语言模型到智能体 | [PDF](lesson01/第1课_朱晨的AI智能体课_从大语言模型到智能体.pdf) | [PDF](lesson01/第1课课后作业使用说明.pdf) | [zip](lesson01/lab1_starter.zip) | [打开目录](lesson01/lab1_starter/) |
+| **01** | 从大语言模型到智能体<br>[▶ 在 B 站观看配套视频](https://www.bilibili.com/video/BV13V2Tz6Eea/) · 用 Codex 抓取公开数据与检查本地环境 | [PDF](lesson01/第1课_朱晨的AI智能体课_从大语言模型到智能体.pdf) | [PDF](lesson01/第1课课后作业使用说明.pdf) | [zip](lesson01/lab1_starter.zip) | [打开目录](lesson01/lab1_starter/) |
 | **02** | 从一个模糊的想法到一张可用于论文的图表 | [PDF](lesson02/第2课_朱晨的AI智能体课_从一个模糊的想法到一张可用在论文中的图表.pdf) | [PDF](lesson02/第2课课后作业使用说明.pdf) | [zip](lesson02/lab2_starter.zip) | [打开目录](lesson02/lab2_starter/) |
 | **03** | 微观调查数据：审查、清理、合并 | [PDF](lesson03/第3课_朱晨的AI智能体课_微观调查数据的审查清理合并.pdf) | [PDF](lesson03/第3课课后作业使用说明.pdf) | [zip](lesson03/lab3_starter.zip) | [打开目录](lesson03/lab3_starter/) |
 | **04** | 计量识别与论文复现，写出第一个 Skill | [PDF](lesson04/第4课_朱晨的AI智能体课_计量识别与论文复现.pdf) | [PDF](lesson04/第4课课后作业使用说明.pdf) | [zip](lesson04/lab4_starter.zip) | [打开目录](lesson04/lab4_starter/) |
@@ -131,7 +131,7 @@ network_access = true
 ## 数据与研究规范
 
 - 课程无法分发任何数据。CHNS、CHARLS 等授权数据请自行申请，不得分享，不得上传到公开仓库。
-- 第 1、2 课的基础作业只用世界银行等机构的公开数据。
+- 第 1 课使用世界银行公开数据，第 2 课基础档使用 FAOSTAT 公开数据。
 - 社交媒体数据只用于个人学习和研究。采集时遵守平台用户协议，控制频率，个人信息去标识化，原始数据不公开。
 
 <a id="workflows"></a>

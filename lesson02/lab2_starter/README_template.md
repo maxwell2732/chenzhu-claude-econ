@@ -16,7 +16,7 @@ python --version   # 填写版本
 
 # 2. 原始数据
 # 社媒数据：原始文件不公开，放在 data/raw/ 下，文件名：____
-# 世界银行数据：python scripts/download.py
+# FAO 数据：python scripts/download_fao.py
 
 # 3. 清理与出图
 python scripts/clean.py data/raw/____
